@@ -1,4 +1,4 @@
-Here are the researches I made to make the NightOS performances and security as best as possible. I write it here to permit you learn about some Node.js specificities or if you're simply looking for the security or the performances of your own applications. I hope you'll have a good reading !
+Here are the researches I made to make the NightOS performances and security as best as possible. I write it here to permit you learn about some Node.js specificities or if you're simply looking for the security or the performances of your own applications. I hope you'll have a good reading!
 
 # Main notes
 
@@ -26,11 +26,11 @@ the Node.js one, this refer to Night.require), 'require_shared', 'NightError' an
 
 The problem I encoutered during the development is about performances. They were pretty bad, a simple code
 that runs a loop one billion times and run just an empty function at each iteration was running about 50 to
-100 times slower than when I run it in the Electron's or Chrome's console ! So I was looking for a solution
+100 times slower than when I run it in the Electron's or Chrome's console! So I was looking for a solution
 when I found the good one : the virtual machines are very slow because when they access to their global scopes,
 it make calls very slow. So I put the application's code into an IIFE (an anonymous function, see details above)
 and now it's running pretty fast. For some scripts it gives crazy results, like the code's I mentionned, it
-runs about 2 times faster when runned into a NightOS application ! But when I put the code into an IIFE to run
+runs about 2 times faster when runned into a NightOS application! But when I put the code into an IIFE to run
 it into the browser's console, the speed is the same.
 
 ```JavaScript
@@ -129,7 +129,7 @@ Here is the output :
 eval: 4.483ms
 vm  : 8.242ms
 
-VM is very slower than standard way, but it's much better than the previous result, right ?
+VM is very slower than standard way, but it's much better than the previous result, right?
 Now we'll have to find a faster way for running VMs.
 
 ## Observation 2
@@ -169,4 +169,4 @@ vm  : 5.323ms
 Another test :
 
 eval: 7.210ms
-vm  : 7.061ms (faster than eval !!)
+vm  : 7.061ms (faster than eval!!)
