@@ -5,7 +5,7 @@ Here are the command-line arguments you can use when you run NightOS with the `n
 | --debug        |   -    | Enables the debug mode
 | --force-debug  |   -    | Enables the debug mode and keeps the developper's tools when the system crashes
 | --main-frame   | *file* | Loads a custom main frame instead of 'index.html' (ref. 1)
-| --force-crash  |   -    | Forces the system to crashes. It permits to manage the errors handler
+| --force-crash  |   -    | Forces the system to crash. It permits to manage the errors handler
 | --language     | *lang* | Changes the system's default language (ref. 2)
 | --load-script  | *file* | Loads a startup script, just before the UI's loading (so before the launcher)
 | --allow-reload |   -    | By default, you can't reload NightOS. This argument allows you to
