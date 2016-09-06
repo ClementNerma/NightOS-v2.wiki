@@ -1,0 +1,3 @@
+Welcome to the NightOS wiki !
+
+This page is still in writing...
