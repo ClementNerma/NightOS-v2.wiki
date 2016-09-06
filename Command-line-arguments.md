@@ -17,7 +17,7 @@ Here is the syntax you have to use :
 $ node start.js --force-debug --load-script=.dev/startup.js --language=fr-FR
 ```
 
-*Ref. 1 :* The loaded frame will be runned as the renderer process and will be able to access the native
+*Ref. 1 :* The loaded frame will be launched as the renderer process and will be able to access the native
 Node.js and Electron features, like 'require' or the 'electron' module. It will also be able to use
 the NightOS Node.js launcher's (*/sys/launcher.js*) functions by using the [Electron's IPC](https://github.com/electron/electron/blob/master/docs/api/ipc-renderer.md#ipcrenderer) feature.
 
