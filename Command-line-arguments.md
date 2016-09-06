@@ -21,5 +21,5 @@ $ node start.js --force-debug --load-script=.dev/startup.js --language=fr-FR
 Node.js and Electron features, like 'require' or the 'electron' module. It will also be able to use
 the NightOS Node.js launcher's (*/sys/launcher.js*) functions by using the [Electron's IPC](https://github.com/electron/electron/blob/master/docs/api/ipc-renderer.md#ipcrenderer) feature.
 
-*Ref. 2 :* NightOS will try to read your translation by loading the */sys/data/translations/<lang>.ntp* file.
+*Ref. 2 :* NightOS will try to read your translation by loading the */sys/data/translations/*lang*.ntp* file.
 Check the *fr-FR.ntp* to see how it's made or check the documentation.
