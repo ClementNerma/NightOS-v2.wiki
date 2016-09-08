@@ -6,3 +6,5 @@ Here are the patched security issues.
 *Note : Document parser is no longer used*
 
 [Patch #3 fb8f7e4](https://github.com/ClementNerma/NightOS/commit/fb8f7e455563188ce70b3421819f94dda12e8417) : Shared libraries were runned into the `Night` class' scope, which was allowing them to access the entire main frame's scope, including Node.js modules.
+
+[Path #4 425dc7f](https://github.com/ClementNerma/NightOS/commit/425dc7fb54e126796343fbbcb8a84fd26b9d04eb) : Shared libraries were read anywhere on the disk. A new entry on the registry would allow applications to read any file on the disk, including NightOS system files (like passwords).
